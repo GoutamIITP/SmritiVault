@@ -1,0 +1,12 @@
+﻿node_modules/
+venv/
+.env
+.DS_Store
+__pycache__/
+*.pyc
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.idea/
+.vscode/
